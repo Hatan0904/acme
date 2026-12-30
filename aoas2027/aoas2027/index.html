@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AOAS 2027｜ACME Online Aerospace Seminar</title>
+<meta name="claude:search" content="AOAS 2027 線上航太研討會的活動網站。可查看活動動機、日期時間、講者陣容，並前往報名表單。黑白極簡風格的單頁網站。">
+<style>
+:root{--bg:#000;--fg:#fff;--mute:#999;--line:#2a2a2a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{color:var(--fg);font:16px/1.8 system-ui,-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--bg)}
+main,header,footer{max-width:880px;margin:0 auto;padding-left:24px;padding-right:24px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{min-height:88vh;display:flex;flex-direction:column;justify-content:center;gap:48px;padding-top:48px;padding-bottom:48px}
+h1 img{display:block;width:100%;height:auto}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid var(--line);padding-top:24px}
+.when{font-size:1.15rem;letter-spacing:.04em}
+.when span{display:block;font-size:.9rem;color:var(--mute)}
+.btn{display:inline-block;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:700;padding:12px 40px;border:1px solid var(--fg);transition:.2s}
+.btn:hover,.btn:focus-visible{background:var(--bg);color:var(--fg)}
+</style>
+<header>
+  <h1><img src="logo.png" alt="AOAS — ACME Online Aerospace Seminar"></h1>
+  <div class="meta">
+    <p class="when">2027.01.24（日）10:00 – 18:00<span>GMT+8｜線上舉行</span></p>
+    <a class="btn" href="https://forms.gle/iB828tnFAPXk9HRu6" target="_blank" rel="noopener">立即報名</a>
+  </div>
+</header>
+<main>
+<style>
+section{display:grid;grid-template-columns:180px 1fr;gap:24px;border-top:1px solid var(--line);padding:72px 0}
+h2{font-size:.95rem;font-weight:400;color:var(--mute);letter-spacing:.2em}
+.lead{font-size:1.5rem;line-height:1.9}
+@media(max-width:640px){section{grid-template-columns:1fr;padding:48px 0}.lead{font-size:1.25rem}}
+</style>
+<section>
+  <h2>辦理動機</h2>
+  <p class="lead">擴展航太圈，讓彼此交流，<br>並邀請專業人士進行線上演講。</p>
+</section>
+<style>
+.talks{border-top:1px solid var(--line);padding:72px 0 16px}
+.talks article{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:40px;align-items:start;margin-top:40px;padding-bottom:56px;border-bottom:1px solid var(--line)}
+.talks article:last-of-type{border:0;padding-bottom:0}
+.talks img{width:100%;height:auto;display:block}
+.talks h3{font-size:1.6rem;letter-spacing:.08em;line-height:1.4}
+.talks .sub{color:var(--mute);font-size:.9rem}
+.talks .topic{font-size:1.2rem;font-weight:700;margin:20px 0}
+.talks p+p.body{margin-top:12px}
+.talks h4{font-size:.85rem;font-weight:400;color:var(--mute);letter-spacing:.15em;margin:24px 0 4px}
+.team{margin-top:40px;font-size:1.2rem}
+.team span{color:var(--mute);font-size:.9rem;margin-right:24px}
+@media(max-width:640px){.talks{padding-top:48px}.talks article{grid-template-columns:1fr;gap:24px}}
+</style>
+<div class="talks">
+<h2>講者與演講</h2>
+<article>
+<img src="yan.jpg" width="1080" height="1350" alt="主講人嚴正：從地球到火星，讓機器人代替人類探索未知">
+<div>
+<p class="sub">主講人</p><h3>嚴正</h3><p class="sub">NASA 噴射推進實驗室（JPL）研究主管</p>
+<p class="topic">從地球到火星，讓機器人代替人類探索未知</p>
+<p class="body">嚴正博士畢業於美國愛荷華大學，取得應用數學博士學位，並輔修機械工程，擁有超過 25 年 NASA 噴射推進實驗室（JPL）研究經驗。</p>
+<p class="body">曾參與精神號、機會號、鳳凰號、好奇號及毅力號等多項重要火星探測任務，長期投入火星機器人的遠端操控、遙現技術與自主控制研究。</p>
+<p class="body">他主導開發的 RSVP（機器人序列規劃與視覺化系統），成為 NASA 火星探測任務的重要操作工具，讓地球上的工程師能透過 3D 視覺化與模擬技術，規劃並驗證數億公里外的機器人行動。</p>
+<p class="body">其研究成果屢獲 NASA 肯定，曾獲 NASA 傑出公共成就獎（2023）、NASA 銀級團隊成就獎（2023）及多項技術創新獎項。</p>
+<h4>研究專長</h4><p>遠端機器人技術、遙現技術、人機互動、機器人自主控制、多體系統模擬。</p>
+</div>
+</article>
+<article>
+<img src="chang.jpg" width="1080" height="1350" alt="講師張詠翔：分歧路口，前途漫漫－火箭導航技術的發展與演進">
+<div>
+<p class="sub">講師</p><h3>張詠翔</h3><p class="sub">國立陽明交通大學 前瞻火箭研究中心（ARRC）研究生</p>
+<p class="topic">分歧路口，前途漫漫－火箭導航技術的發展與演進</p>
+<p class="body">詠翔學長畢業於國立陽明交通大學，取得機械工程學系碩士學位，有著多次火箭研究與發射經驗。</p>
+<p class="body">曾參與 SSTT 與好討厭的感覺等台灣盃火箭競賽，也參與過 Asfaloth Launch-1 和 2025 Asfaloth-2025 以及 HTTP-4。</p>
+<p class="body">曾獲 2025 台灣盃火箭競賽 大專組 第一名、2024 台灣無人飛機創意設計競賽 飛機設計組 第二名、113 學年度 陽明交大 傑出貢獻獎。</p>
+<h4>研究專長</h4><p>火箭、無人機、導航控制與系統工程。</p>
+</div>
+</article>
+<article>
+<img src="ho.jpg" width="1080" height="1350" alt="講師何昌倫：學生也能實踐太空夢：從衛星系統到衛星元件">
+<div>
+<p class="sub">講師</p><h3>何昌倫</h3><p class="sub">日本九州工業大學研究員</p>
+<p class="topic">學生也能實踐太空夢：從衛星系統到衛星元件</p>
+<p class="body">何昌倫畢業於國立成功大學，現就讀日本九州工業大學宇宙系統工學研究所，亦為受日本政府資金支持的研究員。</p>
+<p class="body">自大學時期起投入人造衛星開發，至今已參與臺日共 11 顆衛星的開發計畫，具備衛星系統整合、飛行軟體及姿態控制等實務經驗。曾赴日本宇宙航空研究開發機構（JAXA）實習，參與衛星導航研究。</p>
+<p class="body">目前致力於星載 AI 技術研究，開發結合深度學習與 FPGA 的小型星象追蹤儀（Star Tracker），提升衛星自主姿態判定能力及抗干擾性能。</p>
+<p class="body">研究成果曾於國際太空大會（IAC）等國際學術會議發表，並分別獲臺日新創資金支持，推動星載 AI 運算平台的開發與商業化。未來將進一步延伸投入太空碎片自主觀測與碰撞規避技術研究。</p>
+<h4>研究專長</h4><p>衛星系統工程、星載 AI、FPGA 與嵌入式系統、衛星姿態決定與控制、飛行軟體、太空態勢感知（SSA）。</p>
+</div>
+</article>
+<article>
+<img src="yang.jpg" width="1080" height="1350" alt="講師楊曜鴻：要怎麼看懂火箭發射直播呀？">
+<div>
+<p class="sub">講師</p><h3>楊曜鴻</h3><p class="sub">交大 前瞻火箭研究中心（ARRC）系工組 碩士 3 年級</p>
+<p class="topic">要怎麼看懂火箭發射直播呀？</p>
+<p class="body">從淡江航太系的 STL 太空科技實驗室至交大 ARRC 前瞻火箭中心，累積探空火箭不同次系統經驗，系工的 T 字跨系統能力目前長得像 Dzhanibekov Effect 那個螺桿把手。</p>
+<p class="body">參加過 2024 太空青年人才選訓代表（TYSPP）、2024 亞太太空論壇（APRSAF-30）、2025 台灣盃表演組（RTC）、2025 UAAT 計畫 德州農工交換（TAMU）。</p>
+<h4>研究專長</h4><p>火箭動力學模擬，研究液體晃動對火箭穩定性影響。</p>
+<h4>演講摘要</h4><p>從 SpaceX 後的 Falcon 9 火箭開始，每年全球發射次數暴增，2025年全球就發射了 324 次。每次的發射直播上面喊的 Max Q、MECO、SECO 到底是甚麼？火箭從發射前準備到送衛星到軌道上又再回來，中間都發生了什麼事？聽完後，若是親戚因為你是航太系或太空系問到，你就可以回憶一下這集，跟他們娓娓道來：從 SpaceX 後的……</p>
+</div>
+</article>
+<p class="team"><span>團隊分享</span>石溪高中 BrookX</p>
+<p class="sub">團隊介紹：TBD</p>
+</div>
+<div class="talks">
+<h2>總籌辦人</h2>
+<article>
+<img src="chen.jpg" width="1080" height="1350" alt="總籌辦人陳學浤：打造學生火箭元年">
+<div>
+<p class="sub">主辦單位：ACME</p><h3>陳學浤</h3><p class="sub">ACME 負責人</p>
+<p class="topic">打造學生火箭元年</p>
+<p class="body">陳學浤在年初創立了學生火箭團隊 ACME，旨在將航太推廣出去並教育大眾，所以他積極辦理線下和線上的活動，邀請各個航太專家進行演講和教學。</p>
+<p class="body">曾參與 SST3 的任務並擔任見習生。</p>
+<h4>研究專長</h4><p>火箭與系統工程</p>
+<h4>主辦單位網站</h4><p><a href="https://hatan0904.github.io/acme/#about" target="_blank" rel="noopener">認識 ACME ↗</a></p>
+</div>
+</article>
+</div>
+<style>
+.url{margin-top:16px;font-size:.85rem;color:var(--mute);word-break:break-all}
+</style>
+<section>
+  <h2>報名方式</h2>
+  <div>
+    <a class="btn" href="https://forms.gle/iB828tnFAPXk9HRu6" target="_blank" rel="noopener">前往報名表單</a>
+    <p class="url">https://forms.gle/iB828tnFAPXk9HRu6</p>
+  </div>
+</section>
+</main>
+<style>
+footer{border-top:1px solid var(--line);padding-top:32px;padding-bottom:48px;color:var(--mute);font-size:.85rem}
+</style>
+<footer>AOAS 2027 · ACME Online Aerospace Seminar</footer>
+</body>
+</html>

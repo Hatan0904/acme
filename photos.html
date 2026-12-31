@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>活動相簿｜ACME 學生火箭團隊</title>
+<meta name="description" content="ACME 學生火箭團隊活動相簿">
+<link rel="icon" href="logo.png">
+<style>
+:root{color-scheme:dark}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;background:#000}
+body{background:#000;color:#fff;font:16px/1.9 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+nav{position:sticky;top:0;background:#000;border-bottom:1px solid #222;display:flex;justify-content:center;flex-wrap:wrap;gap:8px 32px;padding:14px 16px}
+nav a{color:#aaa;text-decoration:none;letter-spacing:.1em;font-size:14px}
+nav a:hover,nav a:focus-visible{color:#fff}
+header{min-height:72vh;display:grid;place-items:center;padding:32px 24px}
+header h1{width:min(560px,100%)}header img{display:block;width:100%;height:auto}
+main{max-width:680px;margin:0 auto;padding:0 24px}
+section{padding:80px 0;border-top:1px solid #222;scroll-margin-top:56px}
+h2{font-size:22px;font-weight:500;letter-spacing:.15em;margin-bottom:28px}
+p{color:#bbb}
+p+p{margin-top:12px}
+article{padding:40px 0;border-top:1px solid #1a1a1a}
+article:first-of-type{border-top:0;padding-top:0}
+h3{font-size:18px;font-weight:500;letter-spacing:.05em;margin-bottom:16px}
+article img{display:block;width:100%;height:auto;margin-bottom:20px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 24px;margin-top:20px}
+dt{color:#777}
+dd{color:#bbb}
+.btn{display:inline-block;margin-right:12px;margin-top:24px;padding:8px 24px;border:1px solid #fff;color:#fff;text-decoration:none;letter-spacing:.05em}
+.btn:hover,.btn:focus-visible{background:#fff;color:#000}
+.leader{display:block;width:min(360px,100%);height:auto;margin:0 auto 28px}
+@media (max-width:520px){nav{display:grid;grid-template-columns:auto auto;justify-content:center;gap:4px 32px;padding:10px 16px}section{scroll-margin-top:68px}}
+blockquote{margin:24px 0 32px;padding:20px 0;border-top:1px solid #333;border-bottom:1px solid #333;text-align:center;font-size:18px;letter-spacing:.08em;color:#fff;text-wrap:balance}
+.cv{list-style:none;margin-bottom:32px}
+.cv li{padding:8px 0;border-bottom:1px solid #1a1a1a;color:#bbb}
+footer{text-align:center;color:#666;font-size:13px;padding:48px 16px;border-top:1px solid #222}
+footer a{color:#fff}
+footer p{color:#888}
+.album{max-width:960px;margin:0 auto;padding:56px 24px 80px}
+h1{font-size:22px;font-weight:500;letter-spacing:.15em;margin-bottom:40px}
+h2{font-size:18px;letter-spacing:.05em;margin:48px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:12px;align-items:start}
+.grid img{display:block;width:100%;height:auto}
+</style>
+</head>
+<body>
+<nav>
+  <a href="./">回首頁</a>
+</nav>
+<main class="album">
+  <h1>伍、活動相簿</h1>
+
+  <h2>藍天駝客傲頂峰 COSMOS</h2>
+  <div class="grid">
+    <!-- 加照片：複製下面一行，改檔名 -->
+    <a href="cosmos.jpg"><img src="cosmos.jpg" loading="lazy" alt="藍天駝客傲頂峰 COSMOS大合照"></a>
+    <a href="cosmos2.jpg"><img src="cosmos2.jpg" loading="lazy" alt="藍天駝客傲頂峰 COSMOS活動合影"></a>
+    <a href="cosmos3.jpg"><img src="cosmos3.jpg" loading="lazy" alt="藍天駝客傲頂峰 COSMOS致贈講師費合影"></a>
+  </div>
+
+  <h2>臺灣航太暨天文之探訪</h2>
+  <div class="grid">
+    <a href="visit3.jpg"><img src="visit3.jpg" loading="lazy" alt="臺灣航太暨天文之探訪：TASA 參訪合照"></a>
+    <a href="visit.jpg"><img src="visit.jpg" loading="lazy" alt="臺灣航太暨天文之探訪：火箭實驗室合照"></a>
+    <a href="visit2.jpg"><img src="visit2.jpg" loading="lazy" alt="臺灣航太暨天文之探訪：天文台合照"></a>
+  </div>
+
+  <h2>2027 台灣盃火箭競賽啟動暨 MDR 設計工作坊</h2>
+  <div class="grid">
+    <a href="rtc1.jpg"><img src="rtc1.jpg" loading="lazy" alt="2027 台灣盃火箭競賽啟動暨 MDR 設計工作坊：大合照"></a>
+    <a href="rtc2.jpg"><img src="rtc2.jpg" loading="lazy" alt="2027 台灣盃火箭競賽啟動暨 MDR 設計工作坊：會場合影"></a>
+    <a href="rtc3.jpg"><img src="rtc3.jpg" loading="lazy" alt="2027 台灣盃火箭競賽啟動暨 MDR 設計工作坊：聚餐合影"></a>
+  </div>
+</main>
+<footer>
+  <p>© 2026-2027 ACME</p>
+</footer>
+</body>
+</html>
